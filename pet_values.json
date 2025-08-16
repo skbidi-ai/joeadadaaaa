@@ -1,0 +1,586 @@
+{
+  "rex": {
+    "name": "Rex",
+    "value": "25QI",
+    "demand": "High",
+    "last_updated": "2025-07-08T19:12:30.246000+00:00",
+    "message_id": 1392221828923134045,
+    "image_url": null
+  },
+  "praying_mantis": {
+    "name": "Praying Mantis",
+    "value": "50T",
+    "demand": "Low",
+    "last_updated": "2025-07-07T14:48:37.598000+00:00",
+    "message_id": 1391793034118692894,
+    "image_url": null
+  },
+  "moon_cat": {
+    "name": "Moon cat",
+    "value": "30Q",
+    "demand": "High",
+    "last_updated": "2025-07-07T14:48:37.598000+00:00",
+    "message_id": 1391793034118692894,
+    "image_url": null
+  },
+  "gorilla_chef": {
+    "name": "Gorilla Chef",
+    "value": "750T",
+    "demand": "Medium",
+    "last_updated": "2025-08-11T01:17:11.511000+00:00",
+    "message_id": 1404272405165117470,
+    "image_url": null
+  },
+  "ostrich": {
+    "name": "Ostrich",
+    "value": "125T",
+    "demand": "Medium",
+    "last_updated": "2025-08-11T01:10:56.143000+00:00",
+    "message_id": 1404270830757871749,
+    "image_url": null
+  },
+  "junkbot": {
+    "name": "JunkBot",
+    "value": "500T",
+    "demand": "Medium",
+    "last_updated": "2025-08-10T17:00:07.049000+00:00",
+    "message_id": 1404147312304984155,
+    "image_url": null
+  },
+  "brown_mouse": {
+    "name": "Brown Mouse",
+    "value": "200B",
+    "demand": "Medium",
+    "last_updated": "2025-08-10T02:28:32.537000+00:00",
+    "message_id": 1403927973223993374,
+    "image_url": null
+  },
+  "nihonzaru": {
+    "name": "Nihonzaru",
+    "value": "200T",
+    "demand": "Medium",
+    "last_updated": "2025-08-10T02:24:30.402000+00:00",
+    "message_id": 1403926957636456478,
+    "image_url": null
+  },
+  "lobster_thermidor": {
+    "name": "Lobster Thermidor",
+    "value": "37QI",
+    "demand": "Medium",
+    "last_updated": "2025-08-10T02:10:44.465000+00:00",
+    "message_id": 1403923493405462631,
+    "image_url": null
+  },
+  "flamingo": {
+    "name": "Flamingo",
+    "value": "10B",
+    "demand": "Low",
+    "last_updated": "2025-08-10T02:08:00.134000+00:00",
+    "message_id": 1403922804151287970,
+    "image_url": null
+  },
+  "sunny_side_chicken": {
+    "name": "Sunny Side Chicken",
+    "value": "20B",
+    "demand": "Medium",
+    "last_updated": "2025-08-10T02:05:24.862000+00:00",
+    "message_id": 1403922152893190304,
+    "image_url": null
+  },
+  "bacon_pig": {
+    "name": "Bacon Pig",
+    "value": "50B",
+    "demand": "Low",
+    "last_updated": "2025-08-10T02:04:40.777000+00:00",
+    "message_id": 1403921967987560448,
+    "image_url": null
+  },
+  "pack_bee": {
+    "name": "Pack Bee",
+    "value": "500T",
+    "demand": "Medium",
+    "last_updated": "2025-08-09T07:55:46.265000+00:00",
+    "message_id": 1403647935182278687,
+    "image_url": null
+  },
+  "corrupted_kitsune": {
+    "name": "Corrupted Kitsune",
+    "value": "12Qi",
+    "demand": "High",
+    "last_updated": "2025-07-27T03:26:28.485000+00:00",
+    "message_id": 1398869122288455711,
+    "image_url": null
+  },
+  "corrupted_kodama": {
+    "name": "Corrupted Kodama",
+    "value": "200T",
+    "demand": "High",
+    "last_updated": "2025-08-08T02:30:32.298000+00:00",
+    "message_id": 1403203699806834798,
+    "image_url": null
+  },
+  "kodama": {
+    "name": "Kodama",
+    "value": "120T",
+    "demand": "Low",
+    "last_updated": "2025-08-08T02:29:23.548000+00:00",
+    "message_id": 1403203411448565842,
+    "image_url": null
+  },
+  "koi": {
+    "name": "Koi",
+    "value": "30T",
+    "demand": "Medium",
+    "last_updated": "2025-08-07T17:44:41.976000+00:00",
+    "message_id": 1403071368165064865,
+    "image_url": null
+  },
+  "spaghetti_sloth": {
+    "name": "Spaghetti Sloth",
+    "value": "1.25Q",
+    "demand": "Medium",
+    "last_updated": "2025-08-06T17:42:20.068000+00:00",
+    "message_id": 1402708385094176911,
+    "image_url": null
+  },
+  "french_fry_ferret": {
+    "name": "French Fry Ferret",
+    "value": "30Q",
+    "demand": "Medium High",
+    "last_updated": "2025-08-04T23:36:02.829000+00:00",
+    "message_id": 1402072624074326158,
+    "image_url": null
+  },
+  "silver_monkey": {
+    "name": "Silver Monkey",
+    "value": "10B",
+    "demand": "Medium",
+    "last_updated": "2025-08-03T02:39:23.563000+00:00",
+    "message_id": 1401393988766011493,
+    "image_url": null
+  },
+  "raiju": {
+    "name": "Raiju",
+    "value": "1Q",
+    "demand": "Medium",
+    "last_updated": "2025-07-30T01:10:52.581000+00:00",
+    "message_id": 1399922161430564875,
+    "image_url": null
+  },
+  "kappa": {
+    "name": "Kappa",
+    "value": "744T",
+    "demand": "High",
+    "last_updated": "2025-07-28T16:50:38.684000+00:00",
+    "message_id": 1399433886156722326,
+    "image_url": null
+  },
+  "iguanodon": {
+    "name": "iguanodon",
+    "value": "10T",
+    "demand": "Low",
+    "last_updated": "2025-07-27T23:17:27.096000+00:00",
+    "message_id": 1399168841426141304,
+    "image_url": null
+  },
+  "snail": {
+    "name": "Snail",
+    "value": "350B",
+    "demand": "Low",
+    "last_updated": "2025-07-25T19:50:51.541000+00:00",
+    "message_id": 1398392074969157765,
+    "image_url": null
+  },
+  "tanuki": {
+    "name": "Tanuki",
+    "value": "85T",
+    "demand": "Medium",
+    "last_updated": "2025-07-24T04:09:38.183000+00:00",
+    "message_id": 1397792820672204914,
+    "image_url": null
+  },
+  "giant_ant": {
+    "name": "Giant Ant",
+    "value": "10T",
+    "demand": "Medium",
+    "last_updated": "2025-07-24T03:42:53.364000+00:00",
+    "message_id": 1397786089573322792,
+    "image_url": null
+  },
+  "shiba_inu": {
+    "name": "Shiba Inu",
+    "value": "85B",
+    "demand": "Medium",
+    "last_updated": "2025-07-22T01:34:58.703000+00:00",
+    "message_id": 1397029123981054063,
+    "image_url": null
+  },
+  "bee": {
+    "name": "Bee",
+    "value": "500B",
+    "demand": "Medium",
+    "last_updated": "2025-07-22T01:34:12.789000+00:00",
+    "message_id": 1397028931403776082,
+    "image_url": null
+  },
+  "dog": {
+    "name": "Dog",
+    "value": "100K",
+    "demand": "Terrible",
+    "last_updated": "2025-07-22T01:33:04.080000+00:00",
+    "message_id": 1397028643217211625,
+    "image_url": null
+  },
+  "seagull": {
+    "name": "Seagull",
+    "value": "10M",
+    "demand": "Terrible",
+    "last_updated": "2025-07-22T01:32:06.347000+00:00",
+    "message_id": 1397028401067589815,
+    "image_url": null
+  },
+  "crab": {
+    "name": "Crab",
+    "value": "1M",
+    "demand": "Terrible",
+    "last_updated": "2025-07-22T01:30:27.868000+00:00",
+    "message_id": 1397027988016595047,
+    "image_url": null
+  },
+  "bunny": {
+    "name": "Bunny",
+    "value": "100K",
+    "demand": "Terrible",
+    "last_updated": "2025-07-22T01:28:33.537000+00:00",
+    "message_id": 1397027508477493433,
+    "image_url": null
+  },
+  "kitsune": {
+    "name": "Kitsune",
+    "value": "290Qi",
+    "demand": "High",
+    "last_updated": "2025-07-19T17:32:48.865000+00:00",
+    "message_id": 1396183007714607254,
+    "image_url": null
+  },
+  "ankylosaurus": {
+    "name": "Ankylosaurus",
+    "value": "500T",
+    "demand": "High",
+    "last_updated": "2025-07-18T18:11:15.165000+00:00",
+    "message_id": 1395830293172060311,
+    "image_url": null
+  },
+  "brontosaurus": {
+    "name": "Brontosaurus",
+    "value": "13Q",
+    "demand": "Medium",
+    "last_updated": "2025-07-18T15:03:46.741000+00:00",
+    "message_id": 1395783113862545499,
+    "image_url": null
+  },
+  "starfish": {
+    "name": "Starfish",
+    "value": "25T",
+    "demand": "High",
+    "last_updated": "2025-07-17T05:37:35.622000+00:00",
+    "message_id": 1395278240796381294,
+    "image_url": null
+  },
+  "owl": {
+    "name": "Owl",
+    "value": "360T",
+    "demand": "High",
+    "last_updated": "2025-07-17T04:00:23.506000+00:00",
+    "message_id": 1395253779128913952,
+    "image_url": null
+  },
+  "blood_hedgehog": {
+    "name": "Blood hedgehog",
+    "value": "150T",
+    "demand": "High",
+    "last_updated": "2025-07-17T02:39:13.527000+00:00",
+    "message_id": 1395233352956645396,
+    "image_url": null
+  },
+  "capybara": {
+    "name": "Capybara",
+    "value": "650T",
+    "demand": "High",
+    "last_updated": "2025-07-15T23:06:43.798000+00:00",
+    "message_id": 1394817488851566712,
+    "image_url": null
+  },
+  "triceratops": {
+    "name": "Triceratops",
+    "value": "200T",
+    "demand": "High",
+    "last_updated": "2025-07-08T19:12:30.246000+00:00",
+    "message_id": 1392221828923134045,
+    "image_url": null
+  },
+  "raptor": {
+    "name": "Raptor",
+    "value": "250T",
+    "demand": "Medium",
+    "last_updated": "2025-07-08T19:12:30.246000+00:00",
+    "message_id": 1392221828923134045,
+    "image_url": null
+  },
+  "stegosaurus": {
+    "name": "Stegosaurus",
+    "value": "50T",
+    "demand": "Low",
+    "last_updated": "2025-07-08T19:12:30.246000+00:00",
+    "message_id": 1392221828923134045,
+    "image_url": null
+  },
+  "bear_bee": {
+    "name": "Bear Bee",
+    "value": "12q",
+    "demand": "Medium",
+    "last_updated": "2025-07-08T19:12:30.246000+00:00",
+    "message_id": 1392221828923134045,
+    "image_url": null
+  },
+  "pterodactyl": {
+    "name": "Pterodactyl",
+    "value": "150T",
+    "demand": "Medium",
+    "last_updated": "2025-07-08T19:12:30.246000+00:00",
+    "message_id": 1392221828923134045,
+    "image_url": null
+  },
+  "blood_kiwi": {
+    "name": "Blood Kiwi",
+    "value": "250T",
+    "demand": "Medium",
+    "last_updated": "2025-07-08T19:12:30.246000+00:00",
+    "message_id": 1392221828923134045,
+    "image_url": null
+  },
+  "spinosaurus": {
+    "name": "Spinosaurus",
+    "value": "11Q",
+    "demand": "High",
+    "last_updated": "2025-07-08T19:12:30.246000+00:00",
+    "message_id": 1392221828923134045,
+    "image_url": null
+  },
+  "bald_eagle": {
+    "name": "Bald Eagle",
+    "value": "200T",
+    "demand": "High",
+    "last_updated": "2025-07-08T19:12:30.246000+00:00",
+    "message_id": 1392221828923134045,
+    "image_url": null
+  },
+  "golden_lab": {
+    "name": "Golden Lab",
+    "value": "1M",
+    "demand": "Medium",
+    "last_updated": "2025-07-08T19:12:30.246000+00:00",
+    "message_id": 1392221828923134045,
+    "image_url": null
+  },
+  "petal_bee": {
+    "name": "Petal Bee",
+    "value": "250T",
+    "demand": "Low",
+    "last_updated": "2025-07-08T19:12:30.246000+00:00",
+    "message_id": 1392221828923134045,
+    "image_url": null
+  },
+  "echo_frog": {
+    "name": "Echo Frog",
+    "value": "10Q",
+    "demand": "Medium",
+    "last_updated": "2025-07-08T19:12:30.246000+00:00",
+    "message_id": 1392221828923134045,
+    "image_url": null
+  },
+  "dilophosaurus": {
+    "name": "Dilophosaurus",
+    "value": "110Q",
+    "demand": "High",
+    "last_updated": "2025-07-08T19:12:30.246000+00:00",
+    "message_id": 1392221828923134045,
+    "image_url": null
+  },
+  "night_owl": {
+    "name": "Night Owl",
+    "value": "900T",
+    "demand": "Medium",
+    "last_updated": "2025-07-08T19:12:30.246000+00:00",
+    "message_id": 1392221828923134045,
+    "image_url": null
+  },
+  "seal": {
+    "name": "Seal",
+    "value": "200T",
+    "demand": "High",
+    "last_updated": "2025-07-07T14:48:37.598000+00:00",
+    "message_id": 1391793034118692894,
+    "image_url": null
+  },
+  "toucan": {
+    "name": "Toucan",
+    "value": "260T",
+    "demand": "High",
+    "last_updated": "2025-07-07T14:48:37.598000+00:00",
+    "message_id": 1391793034118692894,
+    "image_url": null
+  },
+  "panda": {
+    "name": "Panda",
+    "value": "460T",
+    "demand": "Medium",
+    "last_updated": "2025-07-07T14:48:37.598000+00:00",
+    "message_id": 1391793034118692894,
+    "image_url": null
+  },
+  "moth": {
+    "name": "Moth",
+    "value": "30T",
+    "demand": "Low",
+    "last_updated": "2025-07-07T14:48:37.598000+00:00",
+    "message_id": 1391793034118692894,
+    "image_url": null
+  },
+  "blood_owl": {
+    "name": "Blood Owl",
+    "value": "1.5Q",
+    "demand": "Extremely High",
+    "last_updated": "2025-07-07T14:48:37.598000+00:00",
+    "message_id": 1391793034118692894,
+    "image_url": null
+  },
+  "disco_bee": {
+    "name": "Disco bee",
+    "value": "120Qi",
+    "demand": "High",
+    "last_updated": "2025-07-07T13:22:52.413000+00:00",
+    "message_id": 1391771453648535642,
+    "image_url": null
+  },
+  "raccoon": {
+    "name": "Raccoon",
+    "value": "140Qi",
+    "demand": "Extremely High",
+    "last_updated": "2025-07-07T13:22:52.413000+00:00",
+    "message_id": 1391771453648535642,
+    "image_url": null
+  },
+  "fennec_fox": {
+    "name": "Fennec Fox",
+    "value": "45Qi",
+    "demand": "High",
+    "last_updated": "2025-07-07T13:22:52.413000+00:00",
+    "message_id": 1391771453648535642,
+    "image_url": null
+  },
+  "butterfly": {
+    "name": "Butterfly",
+    "value": "55Qi",
+    "demand": "High",
+    "last_updated": "2025-07-07T13:22:52.413000+00:00",
+    "message_id": 1391771453648535642,
+    "image_url": null
+  },
+  "mimic_octopus": {
+    "name": "Mimic octopus",
+    "value": "33Qi",
+    "demand": "High",
+    "last_updated": "2025-07-07T13:22:52.413000+00:00",
+    "message_id": 1391771453648535642,
+    "image_url": null
+  },
+  "dragon_fly": {
+    "name": "Dragon fly",
+    "value": "30QI",
+    "demand": "High",
+    "last_updated": "2025-07-07T13:22:52.413000+00:00",
+    "message_id": 1391771453648535642,
+    "image_url": null
+  },
+  "queen_bee": {
+    "name": "Queen bee",
+    "value": "20Qi",
+    "demand": "Low",
+    "last_updated": "2025-07-07T13:22:52.413000+00:00",
+    "message_id": 1391771453648535642,
+    "image_url": null
+  },
+  "polar_bear": {
+    "name": "Polar bear",
+    "value": "1Q",
+    "demand": "Medium",
+    "last_updated": "2025-07-07T13:22:52.413000+00:00",
+    "message_id": 1391771453648535642,
+    "image_url": null
+  },
+  "chicken_zombie": {
+    "name": "Chicken Zombie",
+    "value": "10Qi",
+    "demand": "High",
+    "last_updated": "2025-07-07T13:22:52.413000+00:00",
+    "message_id": 1391771453648535642,
+    "image_url": null
+  },
+  "turtle": {
+    "name": "Turtle",
+    "value": "300T",
+    "demand": "High",
+    "last_updated": "2025-07-07T13:22:52.413000+00:00",
+    "message_id": 1391771453648535642,
+    "image_url": null
+  },
+  "red_fox": {
+    "name": "Red Fox",
+    "value": "500Q",
+    "demand": "Medium",
+    "last_updated": "2025-07-07T13:22:52.413000+00:00",
+    "message_id": 1391771453648535642,
+    "image_url": null
+  },
+  "cooked_owl": {
+    "name": "Cooked owl",
+    "value": "250Q",
+    "demand": "Medium",
+    "last_updated": "2025-07-07T13:22:52.413000+00:00",
+    "message_id": 1391771453648535642,
+    "image_url": null
+  },
+  "hydracinth_macaw": {
+    "name": "Hydracinth Macaw",
+    "value": "100Q",
+    "demand": "Low",
+    "last_updated": "2025-07-07T13:22:52.413000+00:00",
+    "message_id": 1391771453648535642,
+    "image_url": null
+  },
+  "scarlet_macaw": {
+    "name": "Scarlet Macaw",
+    "value": "200Q",
+    "demand": "Medium",
+    "last_updated": "2025-07-07T13:22:52.413000+00:00",
+    "message_id": 1391771453648535642,
+    "image_url": null
+  },
+  "qi": {
+    "name": "Qi",
+    "value": "Demand: High",
+    "demand": "Image:https://media.discordapp.net/attachments/1391481097530904616/1391484304344748274/latest.png?ex=686cb8fe&is=686b677e&hm=65cee419786b8f9e46bf63a93458dc071fa1075dc22d462fb3f282b42d9cf2d4&=&format=webp&quality=lossless",
+    "last_updated": "2025-07-07T13:22:52.413000+00:00",
+    "message_id": 1391771453648535642,
+    "image_url": null
+  },
+  "goffy_ahh_testpet": {
+    "name": "Goffy ahh testpet",
+    "value": "666660Qi",
+    "demand": "Medium",
+    "last_updated": "2025-08-15T08:35:56.186000+00:00",
+    "message_id": 1405832370317430834,
+    "image_url": null
+  }
+}
